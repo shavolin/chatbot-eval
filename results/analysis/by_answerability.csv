@@ -1,0 +1,9 @@
+config,answerable,n,successes,rate
+BM25 A,True,78,37,0.47435897435897434
+BM25 B,True,78,42,0.5384615384615384
+BM25 A,False,20,9,0.45
+BM25 B,False,20,19,0.95
+Semantic A,True,78,34,0.4358974358974359
+Semantic A,False,20,5,0.25
+Semantic B,True,78,33,0.4230769230769231
+Semantic B,False,20,18,0.9

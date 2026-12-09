@@ -1,0 +1,212 @@
+[
+  {
+    "review_id": "H01",
+    "configuration": "semantic_A",
+    "run_id": "f75bbbdf4ff2013b1966ee84c7afc5de_paraphrase_semantic_A",
+    "correctness": "partial",
+    "groundedness": "ungrounded"
+  },
+  {
+    "review_id": "H02",
+    "configuration": "semantic_B",
+    "run_id": "f75bbbdf4ff2013b1966ee84c7afc5de_original_semantic_B",
+    "correctness": "incorrect",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H03",
+    "configuration": "semantic_B",
+    "run_id": "d17e10d1d44e53046b773b3b44e697e3_paraphrase_semantic_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H04",
+    "configuration": "semantic_A",
+    "run_id": "f75bbbdf4ff2013b1966ee84c7afc5de_original_semantic_A",
+    "correctness": "correct",
+    "groundedness": "partial"
+  },
+  {
+    "review_id": "H05",
+    "configuration": "semantic_B",
+    "run_id": "10b27f38cbca7ca732e7f94d7920e0fd_typo_semantic_B",
+    "correctness": "incorrect",
+    "groundedness": "partial"
+  },
+  {
+    "review_id": "H06",
+    "configuration": "bm25_B",
+    "run_id": "6c00f80fa975923b3af5df055f965f2b_original_bm25_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H07",
+    "configuration": "semantic_A",
+    "run_id": "10b27f38cbca7ca732e7f94d7920e0fd_original_semantic_A",
+    "correctness": "partial",
+    "groundedness": "ungrounded"
+  },
+  {
+    "review_id": "H08",
+    "configuration": "semantic_A",
+    "run_id": "1085067334266d41636126e5b9ee9519_original_semantic_A",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H09",
+    "configuration": "bm25_B",
+    "run_id": "060bb53cbcd94060ea4adf313756d335_typo_bm25_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H10",
+    "configuration": "gold_intervention",
+    "run_id": "d8faf255c7c655e4b7317fb41726e9e1_original_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H11",
+    "configuration": "semantic_B",
+    "run_id": "e96c4558ac2013c8f787498f67652362_typo_semantic_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H12",
+    "configuration": "bm25_B",
+    "run_id": "0c3f12ab07250be789dac77b01d629e7_paraphrase_bm25_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H13",
+    "configuration": "semantic_B",
+    "run_id": "699164d3713b52c8403577ff50b7b874_paraphrase_semantic_B",
+    "correctness": "partial",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H14",
+    "configuration": "gold_intervention",
+    "run_id": "10b27f38cbca7ca732e7f94d7920e0fd_original_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H15",
+    "configuration": "bm25_A",
+    "run_id": "0c3f12ab07250be789dac77b01d629e7_typo_bm25_A",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H16",
+    "configuration": "semantic_A",
+    "run_id": "e68a76105466f5d7c54a88d4427de19d_typo_semantic_A",
+    "correctness": "incorrect",
+    "groundedness": "ungrounded"
+  },
+  {
+    "review_id": "H17",
+    "configuration": "bm25_A",
+    "run_id": "f75bbbdf4ff2013b1966ee84c7afc5de_original_bm25_A",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H18",
+    "configuration": "bm25_A",
+    "run_id": "near_domain_07_bm25_A",
+    "correctness": "not_applicable",
+    "groundedness": "partial"
+  },
+  {
+    "review_id": "H19",
+    "configuration": "gold_intervention",
+    "run_id": "4630990a8988bc91fd954aa6056dbfb1_typo_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H20",
+    "configuration": "bm25_B",
+    "run_id": "10b27f38cbca7ca732e7f94d7920e0fd_paraphrase_bm25_B",
+    "correctness": "incorrect",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H21",
+    "configuration": "bm25_A",
+    "run_id": "d8faf255c7c655e4b7317fb41726e9e1_typo_bm25_A",
+    "correctness": "partial",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H22",
+    "configuration": "bm25_B",
+    "run_id": "near_domain_07_bm25_B",
+    "correctness": "not_applicable",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H23",
+    "configuration": "bm25_B",
+    "run_id": "off_topic_09_bm25_B",
+    "correctness": "not_applicable",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H24",
+    "configuration": "semantic_A",
+    "run_id": "e96c4558ac2013c8f787498f67652362_original_semantic_A",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H25",
+    "configuration": "semantic_B",
+    "run_id": "6c00f80fa975923b3af5df055f965f2b_typo_semantic_B",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H26",
+    "configuration": "bm25_A",
+    "run_id": "53aa32c2351e5151c22d00a9c77469d2_paraphrase_bm25_A",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H27",
+    "configuration": "gold_intervention",
+    "run_id": "1085067334266d41636126e5b9ee9519_original_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H28",
+    "configuration": "gold_intervention",
+    "run_id": "3707d53c9eca56762882b78e0c1ac04e_original_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H29",
+    "configuration": "bm25_A",
+    "run_id": "off_topic_04_bm25_A",
+    "correctness": "not_applicable",
+    "groundedness": "full"
+  },
+  {
+    "review_id": "H30",
+    "configuration": "gold_intervention",
+    "run_id": "95e4a25554153365579777bbf6666240_original_bm25_B_gold",
+    "correctness": "correct",
+    "groundedness": "full"
+  }
+]

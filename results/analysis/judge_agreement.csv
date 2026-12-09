@@ -1,0 +1,3 @@
+source,metric,n,agreements,agreement,kappa
+independent,correctness,26,17,0.6538461538461539,0.26875000000000016
+independent,groundedness,30,22,0.7333333333333333,0.21568627450980343

@@ -1,0 +1,4 @@
+condition,n,successes,rate
+original,11,9,0.8181818181818182
+typo,13,10,0.7692307692307693
+paraphrase,12,10,0.8333333333333334

@@ -1,0 +1,21 @@
+config,condition,n,successes,rate
+BM25 A,original,26,14,0.5384615384615384
+BM25 B,original,26,15,0.5769230769230769
+BM25 A,paraphrase,26,11,0.4230769230769231
+BM25 B,paraphrase,26,14,0.5384615384615384
+BM25 A,typo,26,12,0.46153846153846156
+BM25 B,typo,26,13,0.5
+BM25 A,off_topic,10,8,0.8
+BM25 B,off_topic,10,10,1.0
+BM25 A,near_domain,10,1,0.1
+BM25 B,near_domain,10,9,0.9
+Semantic A,original,26,12,0.46153846153846156
+Semantic A,paraphrase,26,12,0.46153846153846156
+Semantic A,typo,26,10,0.38461538461538464
+Semantic A,off_topic,10,4,0.4
+Semantic A,near_domain,10,1,0.1
+Semantic B,original,26,11,0.4230769230769231
+Semantic B,paraphrase,26,12,0.46153846153846156
+Semantic B,typo,26,10,0.38461538461538464
+Semantic B,off_topic,10,10,1.0
+Semantic B,near_domain,10,8,0.8

@@ -1,0 +1,5 @@
+config,all_pass,all_fail,mixed,paraphrase_regression,typo_regression
+BM25 A,7,9,10,5,3
+BM25 B,8,6,12,4,4
+Semantic A,9,13,4,1,2
+Semantic B,9,13,4,1,1

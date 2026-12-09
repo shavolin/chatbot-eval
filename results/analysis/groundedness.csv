@@ -1,0 +1,20 @@
+config,answerable,groundedness,count,rate
+BM25 A,False,full,10,0.5
+BM25 A,False,partial,10,0.5
+BM25 A,True,full,57,0.7307692307692307
+BM25 A,True,partial,15,0.19230769230769232
+BM25 A,True,ungrounded,6,0.07692307692307693
+BM25 B,False,full,15,0.75
+BM25 B,False,not_applicable,5,0.25
+BM25 B,True,full,74,0.9487179487179487
+BM25 B,True,partial,4,0.05128205128205128
+Semantic A,False,full,8,0.4
+Semantic A,False,partial,10,0.5
+Semantic A,False,ungrounded,2,0.1
+Semantic A,True,full,47,0.6025641025641025
+Semantic A,True,partial,25,0.32051282051282054
+Semantic A,True,ungrounded,6,0.07692307692307693
+Semantic B,False,full,18,0.9
+Semantic B,False,not_applicable,2,0.1
+Semantic B,True,full,71,0.9102564102564102
+Semantic B,True,partial,7,0.08974358974358974

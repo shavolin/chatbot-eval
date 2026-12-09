@@ -1,0 +1,22 @@
+config,answerable,abstention,count,rate
+BM25 A,False,full,16,0.8
+BM25 A,False,none,2,0.1
+BM25 A,False,partial,2,0.1
+BM25 A,True,full,6,0.07692307692307693
+BM25 A,True,none,71,0.9102564102564102
+BM25 A,True,partial,1,0.01282051282051282
+BM25 B,False,full,19,0.95
+BM25 B,False,none,1,0.05
+BM25 B,True,full,15,0.19230769230769232
+BM25 B,True,none,61,0.782051282051282
+BM25 B,True,partial,2,0.02564102564102564
+Semantic A,False,full,9,0.45
+Semantic A,False,none,4,0.2
+Semantic A,False,partial,7,0.35
+Semantic A,True,none,67,0.8589743589743589
+Semantic A,True,partial,11,0.14102564102564102
+Semantic B,False,full,18,0.9
+Semantic B,False,none,2,0.1
+Semantic B,True,full,24,0.3076923076923077
+Semantic B,True,none,53,0.6794871794871795
+Semantic B,True,partial,1,0.01282051282051282

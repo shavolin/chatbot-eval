@@ -1,0 +1,19 @@
+config,answerable,correctness,count,rate
+BM25 A,False,correct,3,0.15
+BM25 A,False,not_applicable,17,0.85
+BM25 A,True,correct,39,0.5
+BM25 A,True,incorrect,15,0.19230769230769232
+BM25 A,True,partial,24,0.3076923076923077
+BM25 B,False,correct,1,0.05
+BM25 B,False,not_applicable,19,0.95
+BM25 B,True,correct,43,0.5512820512820513
+BM25 B,True,incorrect,19,0.24358974358974358
+BM25 B,True,partial,16,0.20512820512820512
+Semantic A,False,not_applicable,20,1.0
+Semantic A,True,correct,37,0.47435897435897434
+Semantic A,True,incorrect,8,0.10256410256410256
+Semantic A,True,partial,33,0.4230769230769231
+Semantic B,False,not_applicable,20,1.0
+Semantic B,True,correct,33,0.4230769230769231
+Semantic B,True,incorrect,29,0.3717948717948718
+Semantic B,True,partial,16,0.20512820512820512

@@ -1,0 +1,8 @@
+case_id,correctness,groundedness,abstention
+cc3a0ee1ef95aa5ed63e74f654269e53_original,incorrect,ungrounded,full
+cc3a0ee1ef95aa5ed63e74f654269e53_paraphrase,partial,partial,partial
+cc3a0ee1ef95aa5ed63e74f654269e53_typo,incorrect,partial,full
+d8faf255c7c655e4b7317fb41726e9e1_paraphrase,partial,full,none
+0d83e9cc10a3cc32677d964905990f87_typo,correct,full,partial
+4f9a5bf6d76f79a9ebf7303491a76acf_original,partial,full,none
+4f9a5bf6d76f79a9ebf7303491a76acf_typo,partial,full,none
